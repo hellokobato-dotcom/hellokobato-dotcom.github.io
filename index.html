@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hello kobato · 영은상회 — 공식 홈페이지</title>
+<meta name="description" content="영은상회(hello kobato) 공식 홈페이지입니다. 생활을 가볍게 만드는 작은 앱과 매장, 온라인 판매를 운영합니다.">
+<meta name="theme-color" content="#fffdf7">
+<meta property="og:title" content="hello kobato · 영은상회">
+<meta property="og:description" content="생활을 가볍게 만드는 작은 도구들 — 영은상회(hello kobato) 공식 홈페이지">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f7a5c'/%3E%3Ccircle cx='32' cy='27' r='9' fill='%23fffdf7'/%3E%3Cpath d='M18 46c4-7 9-10 14-10s10 3 14 10' stroke='%23fffdf7' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#16211c; --ink-2:#4a5a52; --ink-3:#7b8a82;
+    --paper:#fffdf7; --paper-2:#f6faf6; --line:#e4ebe4;
+    --green:#1f7a5c; --green-d:#166049; --green-l:#e6f4ec;
+    --sun:#f6b73c;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    line-height:1.72;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,253,247,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.4px;color:var(--ink);font-size:17px}
+  .brand:hover{text-decoration:none}
+  .mark{width:30px;height:30px;border-radius:9px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:14px;font-weight:800}
+  .brand small{display:block;font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:0}
+  nav.links{display:flex;gap:20px;font-size:14px;font-weight:600}
+  nav.links a{color:var(--ink-2)}
+  @media (max-width:620px){ nav.links{gap:14px;font-size:13px} .brand small{display:none} }
+
+  /* hero */
+  .hero{padding:64px 0 40px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--green-l);color:var(--green-d);font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px}
+  h1{font-size:clamp(30px,5.4vw,46px);line-height:1.24;letter-spacing:-1.4px;margin:18px 0 14px;font-weight:800}
+  h1 span{color:var(--green)}
+  .lead{font-size:clamp(15px,2.4vw,18px);color:var(--ink-2);max-width:620px;margin:0}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:700;font-size:14.5px;border:1px solid transparent}
+  .btn.primary{background:var(--green);color:#fff}
+  .btn.primary:hover{background:var(--green-d);text-decoration:none}
+  .btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--green);text-decoration:none}
+
+  /* sections */
+  section{padding:34px 0}
+  h2{font-size:clamp(21px,3.2vw,27px);letter-spacing:-.8px;margin:0 0 6px;font-weight:800}
+  .sub{color:var(--ink-3);font-size:14px;margin:0 0 20px}
+  .grid{display:grid;gap:14px}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:760px){ .grid.three,.grid.two{grid-template-columns:1fr} }
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card h3{margin:10px 0 6px;font-size:16.5px;letter-spacing:-.4px}
+  .card p{margin:0;font-size:14px;color:var(--ink-2)}
+  .ico{width:38px;height:38px;border-radius:11px;background:var(--green-l);display:grid;place-items:center;font-size:19px}
+
+  /* apps */
+  .apps{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+  @media (max-width:760px){ .apps{grid-template-columns:1fr} }
+  .app{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .app .dot{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--paper-2);border:1px solid var(--line);display:grid;place-items:center;font-size:16px}
+  .app b{display:block;font-size:14.5px;letter-spacing:-.3px}
+  .app em{display:block;font-style:normal;font-size:13px;color:var(--ink-3);margin-top:2px}
+  .badge{display:inline-block;margin-top:7px;font-size:11.5px;font-weight:700;color:var(--green-d);background:var(--green-l);border-radius:999px;padding:3px 9px}
+
+  /* info table */
+  .info{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child th,tr:last-child td{border-bottom:0}
+  th{width:34%;background:var(--paper-2);color:var(--ink-2);font-weight:700;font-size:13px}
+  @media (max-width:520px){ th{width:38%} th,td{padding:11px 13px;font-size:13.5px} }
+
+  .contact{background:linear-gradient(135deg,#eef8f1,#fdf6e6);border:1px solid var(--line);border-radius:22px;padding:26px}
+  .contact h3{margin:0 0 6px;font-size:18px;letter-spacing:-.4px}
+  .contact p{margin:0;color:var(--ink-2);font-size:14px}
+  .contact .rows{display:grid;gap:8px;margin-top:16px;font-size:14.5px}
+  .contact .rows div{display:flex;gap:10px;flex-wrap:wrap}
+  .contact .rows b{min-width:72px;color:var(--ink-3);font-size:13px;font-weight:700;padding-top:2px}
+
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 44px;color:var(--ink-3);font-size:12.5px}
+  footer .fnav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px;font-size:13px}
+  footer .fnav a{font-weight:700}
+  footer p{margin:3px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">k</span>
+      <span>hello kobato<small>영은상회</small></span>
+    </a>
+    <nav class="links">
+      <a href="#about">소개</a>
+      <a href="#apps">앱</a>
+      <a href="#business">사업 정보</a>
+      <a href="#contact">문의</a>
+      <a href="privacy.html">개인정보</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="eyebrow">🌿 영은상회 · 생활 도구를 만드는 작은 회사</span>
+    <h1>매일 쓰는 작은 도구를<br><span>가볍고 또렷하게</span> 만듭니다.</h1>
+    <p class="lead">
+      안녕하세요, <b>영은상회(hello kobato)</b>입니다. 매장을 운영하며 알게 된 생활의 불편을
+      스마트폰 앱으로 풀어내고, 필요한 물건을 정직하게 골라 전합니다.
+      복잡한 가입 없이, 필요할 때 바로 쓰는 것 — 저희가 만드는 것들의 기준입니다.
+    </p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#apps">앱 살펴보기</a>
+      <a class="btn ghost" href="privacy.html">개인정보처리방침</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>무엇을 하고 있나요</h2>
+      <p class="sub">작은 회사지만 하는 일은 또렷하게 나눠 두었습니다.</p>
+      <div class="grid three">
+        <div class="card">
+          <div class="ico">📱</div>
+          <h3>생활 도구 앱</h3>
+          <p>식당 원가, 복약 알림, 급여 계산처럼 매일 손이 가는 계산과 기록을 대신하는 앱을 만듭니다.
+             회원가입 없이, 자료는 기기 안에만 두는 것을 원칙으로 합니다.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🍲</div>
+          <h3>매장 운영</h3>
+          <p>경남 김해 장유에서 육전밀면과 갈비탕을 내는 <b>초정육전밀면갈비탕전문점</b>을 운영합니다.
+             현장에서 겪은 문제가 앱의 첫 번째 씨앗이 됩니다.</p>
+        </div>
+        <div class="card">
+          <div class="ico">📦</div>
+          <h3>온라인 판매</h3>
+          <p>실제로 써 보고 괜찮은 생활용품을 골라 직접 포장해 보내드립니다.
+             과한 포장과 과장된 문구 없이, 받은 그대로를 약속합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <h2>만들고 있는 앱</h2>
+      <p class="sub">Google Play 출시를 준비하고 있습니다. 아래 앱은 모두 <b>회원가입·로그인 없이</b> 쓰며,
+        입력한 자료를 저희 서버로 보내지 않습니다.</p>
+      <div class="apps">
+        <div class="app"><div class="dot">🧾</div><div><b>한 그릇 원가</b><em>식당 메뉴 원가·마진 계산</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">💊</div><div><b>큰 약상자</b><em>어르신 복약 알림</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🏠</div><div><b>가족 핑</b><em>부모님 안부 확인</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🧮</div><div><b>알바 계산기</b><em>주휴수당·급여명세</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">💬</div><div><b>리뷰 답글 도우미</b><em>사장님 리뷰 관리</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">📈</div><div><b>오늘 시세</b><em>식자재 시세와 메뉴 원가</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🗂️</div><div><b>가게 정리 노트</b><em>폐업·양도 체크리스트</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🔍</div><div><b>큰글씨 돋보기</b><em>확대·시계·손전등</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🌟</div><div><b>단골 스탬프</b><em>매장 1대 단골 적립장</em><span class="badge">출시 준비</span></div></div>
+        <div class="app"><div class="dot">🎓</div><div><b>폰 하나씩 교실</b><em>시니어 스마트폰 배우기</em><span class="badge">출시 준비</span></div></div>
+      </div>
+      <p class="sub" style="margin-top:16px">출시되는 앱마다 개인정보처리방침을 함께 공개합니다. →
+        <a href="privacy.html"><b>개인정보처리방침 보기</b></a></p>
+    </div>
+  </section>
+
+  <section id="business">
+    <div class="wrap">
+      <h2>사업 정보</h2>
+      <p class="sub">정부 지원·제휴·세금계산서 등에 쓰이는 실제 등록 정보입니다.</p>
+      <div class="info">
+        <table>
+          <tr><th>상호</th><td>영은상회 (hello kobato)</td></tr>
+          <tr><th>대표자</th><td>김영찬</td></tr>
+          <tr><th>사업자등록번호</th><td>181-42-01098</td></tr>
+          <tr><th>주소</th><td>경상남도 김해시 장유로301번길 8-1, 2동 1층 1호 (무계동, 51007)</td></tr>
+          <tr><th>연락처</th><td><a href="tel:+821045756178">+82-10-4575-6178</a></td></tr>
+          <tr><th>이메일</th><td><a href="mailto:dev@hellokobato.com">dev@hellokobato.com</a></td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h3>문의</h3>
+        <p>앱 이용, 제휴, 개인정보 관련 문의 모두 아래로 연락 주세요. 영업일 기준 2일 안에 답드립니다.</p>
+        <div class="rows">
+          <div><b>이메일</b><a href="mailto:dev@hellokobato.com">dev@hellokobato.com</a></div>
+          <div><b>전화</b><a href="tel:+821045756178">+82-10-4575-6178</a></div>
+          <div><b>주소</b><span>경상남도 김해시 장유로301번길 8-1, 2동 1층 1호 (무계동, 51007)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fnav">
+      <a href="#about">소개</a>
+      <a href="#apps">앱</a>
+      <a href="#business">사업 정보</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+    <p><b>영은상회</b> (hello kobato) · 대표 김영찬 · 사업자등록번호 181-42-01098</p>
+    <p>경상남도 김해시 장유로301번길 8-1, 2동 1층 1호 (무계동, 51007) · dev@hellokobato.com</p>
+    <p>© 2026 영은상회(hello kobato). All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
