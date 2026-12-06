@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>개인정보처리방침 · 영은상회(hello kobato)</title>
-<meta name="description" content="영은상회(hello kobato)가 Google Play에서 제공하는 모바일 앱의 개인정보처리방침입니다. 시행일 2026년 12월 5일.">
+<meta name="description" content="영은상회(hello kobato)가 Google Play에서 제공하는 모바일 앱의 개인정보처리방침입니다. 시행일 2026년 12월 6일.">
 <meta name="theme-color" content="#fffdf7">
 <style>
   :root{--ink:#16211c;--ink-2:#4a5a52;--ink-3:#7b8a82;--paper:#fffdf7;--line:#e4ebe4;--green:#1f7a5c;--green-d:#166049;--green-l:#e6f4ec;--amber-l:#fdf6e6}
@@ -58,7 +58,7 @@
 <main class="wrap">
   <div class="head">
     <h1>개인정보처리방침</h1>
-    <p class="meta"><b>시행일:</b> 2026년 12월 6일 · <b>버전:</b> 1.2</p>
+    <p class="meta"><b>시행일:</b> 2026년 12월 6일 · <b>버전:</b> 1.3</p>
     <p class="meta"><b>제공자:</b> 영은상회(hello kobato) · 사업자등록번호 181-42-01098 · 대표 김영찬</p>
     <p class="meta"><b>문의:</b> <a href="mailto:dev@hellokobato.com">dev@hellokobato.com</a> · +82-10-4575-6178</p>
   </div>
@@ -113,6 +113,16 @@
     <tr><td>셀러 마진 계산기</td><td>com.hellokobato.sellermargin</td><td>1688 사입가·배송비·마켓 수수료를 넣어 순마진과 목표 판매가를 계산하는 셀러용 계산기</td></tr>
   </table>
 
+  <h3>코바토 가계부 (2026년 12월 6일 추가)</h3>
+  <p><b>kobato 가계부</b>는 사장님이 가게 돈·집 돈·세금 돈을 나눠 적는 가계부입니다. 회원가입·광고·인앱 결제가 없고,
+     장부(수입·지출 내역, 통장·카드 잔액, 일기·메모, 명함, 경조사 사진)는 <b>기기 안에만</b> 저장되어 개발자에게
+     전송되지 않습니다. 백업·엑셀 파일은 이용자가 고른 휴대폰 위치에 저장되며 개발자는 받지 않습니다.
+     화면 글꼴만 Google Fonts에서 받아옵니다(아래 5항 참고).</p>
+  <table>
+    <tr><th>앱</th><th>패키지명</th><th>용도</th></tr>
+    <tr><td>kobato 가계부</td><td>com.hellokobato.ledger</td><td>가게·집·세금 돈을 나눠 적고 문자를 붙여넣어 바로 기록하는 사장님용 가계부(백업 파일로 기기 이전)</td></tr>
+  </table>
+
   <h2>2. 수집하는 개인정보 항목</h2>
   <p>영은상회는 앱을 이용하는 데 필요한 최소한의 정보만 다루며, <b>이름·주민등록번호·이메일·비밀번호·위치정보를
      수집하지 않습니다.</b> 회원가입 절차가 없기 때문입니다. 앱 안에서 이용자가 직접 입력한 기록은
@@ -124,6 +134,7 @@
     <tr><td>단골 정보<br>(단골 스탬프)</td><td>매장에서 사장님이 입력하는 손님 이름·전화번호·도장 수</td><td>기기 안 앱 저장소</td></tr>
     <tr><td>리뷰 문구</td><td>답글 초안을 만들기 위해 붙여넣은 리뷰 내용</td><td>기기 안 메모리(저장하지 않음)</td></tr>
     <tr><td>게임 기록<br>(게임 9종)</td><td>최고 점수, 진행 단계, 소리·진동 설정</td><td>기기 안 앱 저장소</td></tr>
+    <tr><td>메모·일기·명함·경조사 사진<br>(kobato 가계부)</td><td>이용자가 적은 메모·일기, 명함첩의 이름·연락처, 경조사 앨범 사진·금액</td><td>기기 안 앱 저장소</td></tr>
     <tr><td>계산기 기록<br>(셀러 마진 계산기)</td><td>환율·수수료율 설정, 사입가·판매가·배송비 등 마지막 계산 값</td><td>기기 안 앱 저장소</td></tr>
     <tr><td>문의 메일</td><td>이용자가 dev@hellokobato.com으로 직접 보낸 경우의 이메일 주소·문의 내용</td><td>개발자 메일함</td></tr>
   </table>
@@ -138,6 +149,7 @@
     <li>이용자가 설정한 시간에 알림을 띄우기 위해 (복약 알림 등)</li>
     <li>이용자가 직접 누른 경우에만 문자 보내기 화면으로 넘겨주기 위해 (가족 핑)</li>
     <li>게임의 점수와 진행 단계를 기기에 저장해, 앱을 다시 열었을 때 이어서 보여 주기 위해</li>
+    <li>가계부의 수입·지출·잔액을 계산해 화면에 보여 주고, 앱을 다시 열었을 때 그대로 이어 보여 주기 위해 (기기 안 저장)</li>
     <li>문의에 답변하기 위해 (이용자가 보낸 메일)</li>
     <li>앱의 오류를 고치고 기능을 개선하기 위해 — 이때도 개별 이용자의 자료를 수집하지 않습니다.</li>
   </ul>
@@ -148,6 +160,7 @@
     <tr><th>자료</th><th>보유 기간</th><th>파기 방법</th></tr>
     <tr><td>앱 안의 계산·기록 자료</td><td>이용자가 지울 때까지 (기기 안)</td><td>앱의 ‘모두 지우기’, 앱 삭제, 또는 휴대폰 설정의 앱 데이터 삭제 시 즉시 파기</td></tr>
     <tr><td>단골 정보</td><td>매장에서 지울 때까지 (기기 안)</td><td>손님 삭제·전체 초기화 기능으로 즉시 파기</td></tr>
+    <tr><td>가계부 장부·백업 파일</td><td>이용자가 지울 때까지 (기기 안)</td><td>앱의 ‘모두 지우기’, 앱 삭제, 또는 이용자가 저장한 백업 파일을 직접 삭제</td></tr>
     <tr><td>게임 기록</td><td>이용자가 지울 때까지 (기기 안)</td><td>앱 삭제 또는 휴대폰 설정의 앱 데이터 삭제 시 즉시 파기</td></tr>
     <tr><td>문의 메일</td><td>답변 완료 후 1년</td><td>보유 기간이 지나면 지체 없이 삭제</td></tr>
   </table>
@@ -159,9 +172,12 @@
      위탁하지도 않습니다. 다만 앱을 내려받고 결제할 때 쓰는 <b>Google Play</b>의 결제·설치 과정에서
      구글이 처리하는 정보는 Google의 개인정보처리방침(<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>)을 따릅니다.
      영은상회는 카드번호 등 결제 정보를 받거나 보관하지 않습니다.</p>
+  <p><b>글꼴(Google Fonts).</b> kobato 가계부는 화면 글꼴을 Google Fonts(<code>fonts.googleapis.com</code>,
+     <code>fonts.gstatic.com</code>)에서 받아옵니다. 이때 접속한 기기의 IP 주소 등 통신 정보가 구글에 전달될 수 있으나,
+     장부·개인정보는 전송되지 않습니다. 인터넷이 없으면 휴대폰 기본 글꼴로 표시됩니다.</p>
 
   <h2>6. 개인정보의 국외 이전</h2>
-  <p>개발자 서버가 없으므로 개인정보를 국외로 이전하지 않습니다.</p>
+  <p>개발자 서버가 없으므로 개인정보를 국외로 이전하지 않습니다. 다만 5항의 글꼴(Google Fonts) 요청에 따라 접속 IP 등 통신 정보가 구글(미국)로 전달될 수 있으며, 장부·개인정보는 전송되지 않습니다.</p>
 
   <h2>7. 앱이 요청하는 권한과 쓰임</h2>
   <p>앱마다 필요한 권한만 선언하며, 아래 용도 밖으로는 쓰지 않습니다. 권한은 휴대폰 설정에서 언제든 끌 수 있습니다.</p>
@@ -171,6 +187,7 @@
     <tr><td>알림</td><td>큰 약상자 등</td><td>이용자가 정한 시간에 복약 알림을 띄웁니다.</td></tr>
     <tr><td>카메라</td><td>큰글씨 돋보기</td><td>화면을 비추어 확대해 보여 줍니다. 사진을 저장하거나 전송하지 않습니다.</td></tr>
     <tr><td>문자 보내기 화면 열기</td><td>가족 핑</td><td>이용자가 ‘보내기’를 누를 때 기본 문자 앱을 열어 내용을 채워 둡니다. 실제 발송은 이용자가 직접 하며, 개발자는 문자 내용과 수신 번호를 받지 않습니다.</td></tr>
+    <tr><td>파일 저장(백업·엑셀 내보내기)</td><td>kobato 가계부</td><td>저장할 때 안드로이드 기본 저장 창에서 이용자가 고른 위치에만 씁니다. 사진·파일 접근 권한을 요청하지 않습니다.</td></tr>
     <tr><td>위치·연락처·마이크·사진첩</td><td>없음</td><td>요청하지 않습니다.</td></tr>
   </table>
 
@@ -217,7 +234,9 @@
      2026년 12월 5일에는 게임 6종(냥냐냥 행성 머지, 블록 블라스트 네온, 버스 탈출! 컬러 매치, 펭귄 무한 계단,
      네온 피아노 타일, 코바토 붕어빵 타이쿤)을 대상 앱 목록에 더하고, 게임 기록의 기기 내 저장·파기 기준을 밝혔습니다.
      2026년 12월 6일에는 게임 3종(숫자 게이트 러너, 코스믹 레일 퍼즐, 코바토 알까기·까롬)과 셀러 마진 계산기
-     (com.hellokobato.sellermargin, 전 기능 무료)를 대상 앱 목록에 더하고, 계산기 설정·계산 값의 기기 내 저장 항목을 밝혔습니다.</p>
+     (com.hellokobato.sellermargin, 전 기능 무료)를 대상 앱 목록에 더하고, 계산기 설정·계산 값의 기기 내 저장 항목을 밝혔습니다.
+     같은 날 코바토 가계부(com.hellokobato.ledger)를 더하고(버전 1.3), 장부·백업 파일의 기기 내 저장과 파일 저장 방식(권한 없음),
+     화면 글꼴을 Google Fonts에서 받아오는 점을 밝혔습니다.</p>
 
   <div class="en">
     <h2>English Summary</h2>
@@ -229,6 +248,7 @@
       <li><b>What we do not collect:</b> name, email, phone number, location, contacts, photos, advertising ID, or usage analytics.</li>
       <li><b>Retention:</b> app data is deleted when you delete it in the app or uninstall the app. Inquiry emails are kept for 1 year after we reply.</li>
       <li><b>Games.</b> Our nine games (nyangmerge, blockblast, busfever, penguinstairs, neontiles, bungeotycoon, gaterunner, cosmicrail, carromclash) have no accounts, ads, or in-app purchases. Scores and settings are stored on the device only and never sent to us.</li>
+      <li><b>Household ledger (kobato 가계부, com.hellokobato.ledger).</b> No account, ads, or in-app purchases. Entries, account/card balances, memos, diaries, business cards and event photos are stored on the device only. Backup and Excel files are written only to a location you choose through the system file picker; we never receive them. The app downloads its display font from Google Fonts (fonts.googleapis.com), which may receive your IP address; no ledger data is sent.</li>
       <li><b>Seller margin calculator.</b> com.hellokobato.sellermargin is free (no ads, no in-app purchases). Exchange rates, fee settings and the values you calculate are stored on the device only and never sent to us.</li>
       <li><b>No third parties.</b> We do not sell, share, or outsource personal data. Payments and app distribution are handled by Google Play under Google's own privacy policy.</li>
       <li><b>Permissions:</b> internet (load in-app pages), notifications (reminders), camera (magnifier only), and opening your messaging app when you tap “send”. Declining a permission only disables that feature.</li>
